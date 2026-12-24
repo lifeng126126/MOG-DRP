@@ -1,0 +1,19 @@
+{
+  "drug_ids_with_smiles": 498,
+  "unique_canonical_compounds_smiles_table": 414,
+  "gdsc1_raw_rows": 333161,
+  "gdsc2_raw_rows": 242036,
+  "gdsc_combined_nonnull_rows": 575197,
+  "gdsc_with_valid_smiles_rows": 475825,
+  "common_cell_lines": 946,
+  "rows_after_cell_filter_before_dedup": 460988,
+  "unique_compounds_in_pairs": 414,
+  "unique_cell_drug_pairs": 348578,
+  "matrix_coverage_pct": 89.0,
+  "pairs_from_gdsc2": 189988,
+  "pairs_from_gdsc1": 158590,
+  "breast_cell_lines": 51,
+  "tnbc_cell_lines": 22,
+  "gdsc1_unique_pairs": 247365,
+  "gdsc2_nonoverlap_pairs": 101213
+}

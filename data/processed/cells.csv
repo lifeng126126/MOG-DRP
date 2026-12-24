@@ -1,0 +1,947 @@
+cell_idx,cell_id,cell_name,tissue,cancer_type
+0,SIDM00003,M14,Skin,Melanoma
+1,SIDM00023,TE-12,Esophagus,Esophageal Squamous Cell Carcinoma
+2,SIDM00040,TMK-1,Stomach,Gastric Carcinoma
+3,SIDM00041,STS-0421,Stomach,Gastric Carcinoma
+4,SIDM00042,PL4,Pancreas,Pancreatic Carcinoma
+5,SIDM00043,PCI-4B,Head and Neck,Head and Neck Carcinoma
+6,SIDM00044,PCI-30,Head and Neck,Head and Neck Carcinoma
+7,SIDM00045,HSC-39,Stomach,Gastric Carcinoma
+8,SIDM00046,H3255,Lung,Non-Small Cell Lung Carcinoma
+9,SIDM00047,EMC-BAC-2,Lung,Non-Small Cell Lung Carcinoma
+10,SIDM00048,EMC-BAC-1,Lung,Non-Small Cell Lung Carcinoma
+11,SIDM00049,DiFi,Large Intestine,Colorectal Carcinoma
+12,SIDM00050,CHSA0108,Bone,Chondrosarcoma
+13,SIDM00051,CHSA0011,Bone,Chondrosarcoma
+14,SIDM00052,HCE-4,Esophagus,Esophageal Squamous Cell Carcinoma
+15,SIDM00053,MZ1-PC,Pancreas,Pancreatic Carcinoma
+16,SIDM00056,K5,Thyroid,Thyroid Gland Carcinoma
+17,SIDM00064,HLE,Liver,Hepatocellular Carcinoma
+18,SIDM00077,BICR10,Head and Neck,Oral Cavity Carcinoma
+19,SIDM00078,BICR31,Head and Neck,Oral Cavity Carcinoma
+20,SIDM00079,SK-OV-3,Ovary,Ovarian Carcinoma
+21,SIDM00080,SK-MEL-5,Skin,Melanoma
+22,SIDM00081,SK-MEL-28,Skin,Melanoma
+23,SIDM00082,SK-MEL-2,Skin,Melanoma
+24,SIDM00083,SF539,Central Nervous System,Glioblastoma
+25,SIDM00084,SF295,Central Nervous System,Glioblastoma
+26,SIDM00085,SF268,Central Nervous System,Glioma
+27,SIDM00086,RXF393,Kidney,Kidney Carcinoma
+28,SIDM00087,RPMI-8226,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+29,SIDM00090,OVCAR-8,Ovary,Ovarian Carcinoma
+30,SIDM00091,OVCAR-5,Ovary,Ovarian Carcinoma
+31,SIDM00092,OVCAR-4,Ovary,Ovarian Carcinoma
+32,SIDM00094,SN12C,Kidney,Kidney Carcinoma
+33,SIDM00095,SNB75,Central Nervous System,Glioblastoma
+34,SIDM00096,SR,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+35,SIDM00097,T47D,Breast,Breast Carcinoma
+36,SIDM00105,OVCAR-3,Ovary,Ovarian Carcinoma
+37,SIDM00107,UACC-62,Skin,Melanoma
+38,SIDM00108,UACC-257,Skin,Melanoma
+39,SIDM00111,U251,Central Nervous System,Glioma
+40,SIDM00112,U031,Kidney,Kidney Carcinoma
+41,SIDM00113,TK10,Kidney,Kidney Carcinoma
+42,SIDM00115,PCI-6A,Head and Neck,Head and Neck Carcinoma
+43,SIDM00116,NCI-H522,Lung,Non-Small Cell Lung Carcinoma
+44,SIDM00117,NCI-H322M,Lung,Non-Small Cell Lung Carcinoma
+45,SIDM00118,HCC2998,Large Intestine,Colorectal Carcinoma
+46,SIDM00119,EKVX,Lung,Non-Small Cell Lung Carcinoma
+47,SIDM00120,DU-145,Prostate,Prostate Carcinoma
+48,SIDM00121,CCRF-CEM,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+49,SIDM00122,BT-549,Breast,Breast Carcinoma
+50,SIDM00123,ACHN,Kidney,Kidney Carcinoma
+51,SIDM00124,A498,Kidney,Kidney Carcinoma
+52,SIDM00125,786-0,Kidney,Kidney Carcinoma
+53,SIDM00126,K2,Skin,Melanoma
+54,SIDM00127,JHU-022,Head and Neck,Oral Cavity Carcinoma
+55,SIDM00128,JHU-011,Head and Neck,Head and Neck Carcinoma
+56,SIDM00129,G-MEL,Skin,Melanoma
+57,SIDM00130,CFPAC-1,Pancreas,Pancreatic Carcinoma
+58,SIDM00132,BxPC-3,Pancreas,Pancreatic Carcinoma
+59,SIDM00133,HOP-62,Lung,Non-Small Cell Lung Carcinoma
+60,SIDM00134,HOP-92,Lung,Non-Small Cell Lung Carcinoma
+61,SIDM00135,Hs-578-T,Breast,Breast Carcinoma
+62,SIDM00136,HT-29,Large Intestine,Colorectal Carcinoma
+63,SIDM00137,NCI-H3122,Lung,Non-Small Cell Lung Carcinoma
+64,SIDM00138,NCI-H23,Lung,Non-Small Cell Lung Carcinoma
+65,SIDM00139,NCI-H226,Lung,Mesothelioma
+66,SIDM00140,COLO-792,Skin,Melanoma
+67,SIDM00142,COLO-684,Endometrium,Endometrial Carcinoma
+68,SIDM00143,COLO-668,Lung,Small Cell Lung Carcinoma
+69,SIDM00144,NCI-H460,Lung,Non-Small Cell Lung Carcinoma
+70,SIDM00145,MOLT-4,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+71,SIDM00146,MDA-MB-231,Breast,Breast Carcinoma
+72,SIDM00148,MCF7,Breast,Breast Carcinoma
+73,SIDM00149,LOXIMVI,Skin,Melanoma
+74,SIDM00150,KM12,Large Intestine,Colorectal Carcinoma
+75,SIDM00151,IGROV-1,Ovary,Ovarian Carcinoma
+76,SIDM00155,PCI-38,Head and Neck,Head and Neck Carcinoma
+77,SIDM00156,NB7,Peripheral Nervous System,Neuroblastoma
+78,SIDM00157,KP-N-YS,Peripheral Nervous System,Neuroblastoma
+79,SIDM00172,BB30-HNC,Head and Neck,Head and Neck Carcinoma
+80,SIDM00174,BB49-HNC,Head and Neck,Head and Neck Carcinoma
+81,SIDM00175,CP50-MEL-B,Skin,Melanoma
+82,SIDM00176,CHSA8926,Bone,Chondrosarcoma
+83,SIDM00179,MZ2-MEL,Skin,Melanoma
+84,SIDM00180,LB996-RCC,Kidney,Kidney Carcinoma
+85,SIDM00181,LB831-BLC,Bladder,Bladder Carcinoma
+86,SIDM00182,LB771-HNC,Head and Neck,Head and Neck Carcinoma
+87,SIDM00183,LB647-SCLC,Lung,Small Cell Lung Carcinoma
+88,SIDM00184,LB373-MEL-D,Skin,Melanoma
+89,SIDM00185,LB2518-MEL,Skin,Melanoma
+90,SIDM00186,LB2241-RCC,Kidney,Kidney Carcinoma
+91,SIDM00187,LB1047-RCC,Kidney,Kidney Carcinoma
+92,SIDM00188,HA7-RCC,Kidney,Kidney Carcinoma
+93,SIDM00189,CP67-MEL,Skin,Melanoma
+94,SIDM00190,CP66-MEL,Skin,Melanoma
+95,SIDM00191,BB65-RCC,Kidney,Kidney Carcinoma
+96,SIDM00193,SNU-81,Large Intestine,Colorectal Carcinoma
+97,SIDM00194,SNU-61,Large Intestine,Colorectal Carcinoma
+98,SIDM00195,EW-24,Bone,Ewing's Sarcoma
+99,SIDM00196,EW-22,Bone,Ewing's Sarcoma
+100,SIDM00197,EW-18,Bone,Ewing's Sarcoma
+101,SIDM00198,EW-16,Bone,Ewing's Sarcoma
+102,SIDM00199,CS1,Bone,Chondrosarcoma
+103,SIDM00200,EW-12,Bone,Ewing's Sarcoma
+104,SIDM00201,EW-7,Bone,Ewing's Sarcoma
+105,SIDM00202,EW-3,Bone,Ewing's Sarcoma
+106,SIDM00203,EW-11,Bone,Ewing's Sarcoma
+107,SIDM00205,EW-1,Bone,Ewing's Sarcoma
+108,SIDM00206,D-566MG,Central Nervous System,Glioblastoma
+109,SIDM00207,D-542MG,Central Nervous System,Glioblastoma
+110,SIDM00208,D-502MG,Central Nervous System,Glioblastoma
+111,SIDM00209,D-423MG,Central Nervous System,Glioblastoma
+112,SIDM00210,A2780,Ovary,Ovarian Carcinoma
+113,SIDM00211,ALL-PO,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+114,SIDM00212,CAS-1,Central Nervous System,Glioblastoma
+115,SIDM00213,FTC-133,Thyroid,Thyroid Gland Carcinoma
+116,SIDM00214,SNU-407,Large Intestine,Colorectal Carcinoma
+117,SIDM00215,SNU-283,Large Intestine,Colorectal Carcinoma
+118,SIDM00216,SNU-175,Large Intestine,Colorectal Carcinoma
+119,SIDM00217,SNU-1040,Large Intestine,Colorectal Carcinoma
+120,SIDM00218,RO82-W-1,Thyroid,Thyroid Gland Carcinoma
+121,SIDM00220,OC-314,Ovary,Ovarian Carcinoma
+122,SIDM00222,MPP-89,Lung,Mesothelioma
+123,SIDM00223,IST-SL1,Lung,Small Cell Lung Carcinoma
+124,SIDM00224,IST-MES1,Lung,Mesothelioma
+125,SIDM00225,IST-MEL1,Skin,Melanoma
+126,SIDM00227,GI-ME-N,Peripheral Nervous System,Neuroblastoma
+127,SIDM00230,IST-SL2,Lung,Small Cell Lung Carcinoma
+128,SIDM00231,NCC010,Kidney,Kidney Carcinoma
+129,SIDM00232,NCC021,Kidney,Kidney Carcinoma
+130,SIDM00233,ATN-1,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+131,SIDM00234,TC-YIK,Cervix,Other Solid Cancers
+132,SIDM00235,RCC10RGB,Kidney,Kidney Carcinoma
+133,SIDM00237,PC-14,Lung,Non-Small Cell Lung Carcinoma
+134,SIDM00238,OVK-18,Ovary,Ovarian Carcinoma
+135,SIDM00239,OS-RC-2,Kidney,Kidney Carcinoma
+136,SIDM00240,OMC-1,Cervix,Cervical Carcinoma
+137,SIDM00241,OCUB-M,Breast,Breast Carcinoma
+138,SIDM00242,NOS-1,Bone,Osteosarcoma
+139,SIDM00243,NEC8,Testis,Other Solid Cancers
+140,SIDM00244,NB69,Peripheral Nervous System,Neuroblastoma
+141,SIDM00245,MS-1,Lung,Small Cell Lung Carcinoma
+142,SIDM00247,MKN45,Stomach,Gastric Carcinoma
+143,SIDM00249,TE-15,Esophagus,Esophageal Squamous Cell Carcinoma
+144,SIDM00250,TE-4,Esophagus,Esophageal Squamous Cell Carcinoma
+145,SIDM00251,TGBC11TKB,Stomach,Gastric Carcinoma
+146,SIDM00252,TGBC1TKB,Biliary Tract,Biliary Tract Carcinoma
+147,SIDM00253,NB6,Peripheral Nervous System,Neuroblastoma
+148,SIDM00254,NB5,Peripheral Nervous System,Neuroblastoma
+149,SIDM00255,NB17,Peripheral Nervous System,Neuroblastoma
+150,SIDM00256,NB14,Peripheral Nervous System,Neuroblastoma
+151,SIDM00257,NB13,Peripheral Nervous System,Neuroblastoma
+152,SIDM00258,NB12,Peripheral Nervous System,Neuroblastoma
+153,SIDM00259,NB10,Peripheral Nervous System,Neuroblastoma
+154,SIDM00260,MKN28,Stomach,Gastric Carcinoma
+155,SIDM00261,ES8,Bone,Ewing's Sarcoma
+156,SIDM00262,ES6,Bone,Ewing's Sarcoma
+157,SIDM00263,ES5,Bone,Ewing's Sarcoma
+158,SIDM00264,ES4,Bone,Ewing's Sarcoma
+159,SIDM00266,ES1,Bone,Ewing's Sarcoma
+160,SIDM00267,TGBC24TKB,Biliary Tract,Biliary Tract Carcinoma
+161,SIDM00269,ES7,Bone,Ewing's Sarcoma
+162,SIDM00270,PCI-15A,Head and Neck,Head and Neck Carcinoma
+163,SIDM00271,MKN1,Stomach,Gastric Carcinoma
+164,SIDM00272,MDA-MB-453,Breast,Breast Carcinoma
+165,SIDM00273,GI-1,Central Nervous System,Glioblastoma
+166,SIDM00274,GCIY,Stomach,Gastric Carcinoma
+167,SIDM00276,ETK-1,Biliary Tract,Biliary Tract Carcinoma
+168,SIDM00277,EoL-1-cell,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+169,SIDM00278,EC-GI-10,Esophagus,Esophageal Squamous Cell Carcinoma
+170,SIDM00279,ECC12,Stomach,Gastric Carcinoma
+171,SIDM00280,ECC10,Stomach,Gastric Carcinoma
+172,SIDM00281,DJM-1,Skin,Other Solid Cancers
+173,SIDM00282,CW-2,Large Intestine,Colorectal Carcinoma
+174,SIDM00283,CTB-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+175,SIDM00284,COLO-679,Skin,Melanoma
+176,SIDM00285,CHP-134,Peripheral Nervous System,Neuroblastoma
+177,SIDM00286,CHP-126,Peripheral Nervous System,Neuroblastoma
+178,SIDM00287,BALL-1,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+179,SIDM00289,HAL-01,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+180,SIDM00290,HGC-27,Stomach,Gastric Carcinoma
+181,SIDM00291,HMV-II,Skin,Melanoma
+182,SIDM00292,LU-165,Lung,Small Cell Lung Carcinoma
+183,SIDM00293,LU-139,Lung,Small Cell Lung Carcinoma
+184,SIDM00294,LU-135,Lung,Small Cell Lung Carcinoma
+185,SIDM00296,LU-134-A,Lung,Small Cell Lung Carcinoma
+186,SIDM00297,LC-2-ad,Lung,Non-Small Cell Lung Carcinoma
+187,SIDM00299,MFH-ino,Soft Tissue,Other Sarcomas
+188,SIDM00301,KP-4,Pancreas,Pancreatic Carcinoma
+189,SIDM00302,KGN,Ovary,Other Solid Cancers
+190,SIDM00303,JHOS-4,Ovary,Ovarian Carcinoma
+191,SIDM00304,JHOS-3,Ovary,Ovarian Carcinoma
+192,SIDM00305,JHOS-2,Ovary,Ovarian Carcinoma
+193,SIDM00306,IA-LM,Lung,Non-Small Cell Lung Carcinoma
+194,SIDM00308,KU812,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+195,SIDM00312,L-363,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+196,SIDM00313,L-1236,Haematopoietic and Lymphoid,Hodgkin's Lymphoma
+197,SIDM00315,YKG-1,Central Nervous System,Glioblastoma
+198,SIDM00316,YH-13,Central Nervous System,Glioblastoma
+199,SIDM00317,VMRC-RCZ,Kidney,Kidney Carcinoma
+200,SIDM00318,VMRC-RCW,Kidney,Kidney Carcinoma
+201,SIDM00319,VMRC-MELG,Skin,Melanoma
+202,SIDM00320,VMRC-LCD,Lung,Non-Small Cell Lung Carcinoma
+203,SIDM00321,TYK-nu,Ovary,Ovarian Carcinoma
+204,SIDM00322,T-T,Esophagus,Esophageal Squamous Cell Carcinoma
+205,SIDM00323,TK,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+206,SIDM00324,TGW,Peripheral Nervous System,Neuroblastoma
+207,SIDM00325,TE-9,Esophagus,Esophageal Squamous Cell Carcinoma
+208,SIDM00326,TE-8,Esophagus,Esophageal Squamous Cell Carcinoma
+209,SIDM00327,L-428,Haematopoietic and Lymphoid,Hodgkin's Lymphoma
+210,SIDM00328,TE-6,Esophagus,Esophageal Squamous Cell Carcinoma
+211,SIDM00329,L-540,Haematopoietic and Lymphoid,Hodgkin's Lymphoma
+212,SIDM00330,LAN-6,Peripheral Nervous System,Neuroblastoma
+213,SIDM00331,MHH-CALL-2,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+214,SIDM00332,MFM-223,Breast,Breast Carcinoma
+215,SIDM00333,MFE-319,Endometrium,Endometrial Carcinoma
+216,SIDM00334,MFE-296,Endometrium,Endometrial Carcinoma
+217,SIDM00335,MFE-280,Endometrium,Endometrial Carcinoma
+218,SIDM00336,MEL-JUSO,Skin,Melanoma
+219,SIDM00337,MEL-HO,Skin,Melanoma
+220,SIDM00338,ME-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+221,SIDM00339,LXF-289,Lung,Non-Small Cell Lung Carcinoma
+222,SIDM00340,LP-1,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+223,SIDM00341,LOU-NH91,Lung,Squamous Cell Lung Carcinoma
+224,SIDM00342,LOUCY,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+225,SIDM00343,LN-405,Central Nervous System,Glioblastoma
+226,SIDM00344,LCLC-97TM1,Lung,Non-Small Cell Lung Carcinoma
+227,SIDM00345,LCLC-103H,Lung,Non-Small Cell Lung Carcinoma
+228,SIDM00346,LAMA-84,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+229,SIDM00347,TE-5,Esophagus,Esophageal Squamous Cell Carcinoma
+230,SIDM00348,TE-11,Esophagus,Esophageal Squamous Cell Carcinoma
+231,SIDM00349,TE-10,Esophagus,Esophageal Squamous Cell Carcinoma
+232,SIDM00350,SAT,Head and Neck,Head and Neck Carcinoma
+233,SIDM00352,RMG-I,Ovary,Ovarian Carcinoma
+234,SIDM00353,RKN,Soft Tissue,Other Sarcomas
+235,SIDM00354,RERF-LC-Sq1,Lung,Squamous Cell Lung Carcinoma
+236,SIDM00355,RERF-LC-MS,Lung,Non-Small Cell Lung Carcinoma
+237,SIDM00356,RERF-LC-KJ,Lung,Non-Small Cell Lung Carcinoma
+238,SIDM00358,RERF-GC-1B,Stomach,Gastric Carcinoma
+239,SIDM00359,RCM-1,Large Intestine,Colorectal Carcinoma
+240,SIDM00360,QGP-1,Pancreas,Other Solid Cancers
+241,SIDM00362,P32-ISH,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+242,SIDM00363,P31-FUJ,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+243,SIDM00364,P30-OHK,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+244,SIDM00365,SBC-1,Lung,Small Cell Lung Carcinoma
+245,SIDM00367,SBC-3,Lung,Small Cell Lung Carcinoma
+246,SIDM00368,SBC-5,Lung,Small Cell Lung Carcinoma
+247,SIDM00369,TE-1,Esophagus,Esophageal Squamous Cell Carcinoma
+248,SIDM00370,TALL-1,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+249,SIDM00371,SUIT-2,Pancreas,Pancreatic Carcinoma
+250,SIDM00373,SNG-M,Endometrium,Endometrial Carcinoma
+251,SIDM00374,SLVL,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+252,SIDM00375,SKN-3,Head and Neck,Head and Neck Carcinoma
+253,SIDM00376,MHH-CALL-4,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+254,SIDM00377,SKN,Uterus,Other Sarcomas
+255,SIDM00379,SK-MG-1,Central Nervous System,Glioma
+256,SIDM00380,SKM-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+257,SIDM00381,SKG-IIIa,Cervix,Cervical Carcinoma
+258,SIDM00382,SF126,Central Nervous System,Glioblastoma
+259,SIDM00383,SCH,Stomach,Gastric Carcinoma
+260,SIDM00384,SCC-3,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+261,SIDM00386,MHH-ES-1,Bone,Ewing's Sarcoma
+262,SIDM00387,MHH-NB-11,Peripheral Nervous System,Neuroblastoma
+263,SIDM00388,MHH-PREB-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+264,SIDM00389,SU-DHL-10,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+265,SIDM00390,SU-DHL-1,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+266,SIDM00391,SK-MM-2,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+267,SIDM00392,SK-MEL-30,Skin,Melanoma
+268,SIDM00393,SK-GT-2,Stomach,Gastric Carcinoma
+269,SIDM00394,SISO,Cervix,Cervical Carcinoma
+270,SIDM00395,SIMA,Peripheral Nervous System,Neuroblastoma
+271,SIDM00396,SIG-M5,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+272,SIDM00399,SCC90,Head and Neck,Head and Neck Carcinoma
+273,SIDM00400,SC-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+274,SIDM00401,RVH-421,Skin,Melanoma
+275,SIDM00402,RT-112,Bladder,Bladder Carcinoma
+276,SIDM00403,RPMI-8402,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+277,SIDM00404,SU-DHL-16,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+278,SIDM00405,SU-DHL-4,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+279,SIDM00406,SU-DHL-5,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+280,SIDM00407,SU-DHL-6,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+281,SIDM00410,YT,Haematopoietic and Lymphoid,Other Blood Cancers
+282,SIDM00411,YAPC,Pancreas,Pancreatic Carcinoma
+283,SIDM00412,WSU-NHL,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+284,SIDM00413,WSU-DLCL2,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+285,SIDM00415,ROS-50,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+286,SIDM00416,VAL,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+287,SIDM00417,U-266,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+288,SIDM00418,TT2609-C02,Thyroid,Thyroid Gland Carcinoma
+289,SIDM00419,TC-71,Bone,Ewing's Sarcoma
+290,SIDM00420,SW1710,Bladder,Bladder Carcinoma
+291,SIDM00421,SUP-M2,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+292,SIDM00422,SUP-HD1,Haematopoietic and Lymphoid,Hodgkin's Lymphoma
+293,SIDM00423,SU-DHL-8,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+294,SIDM00424,U-698-M,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+295,SIDM00425,OVTOKO,Ovary,Ovarian Carcinoma
+296,SIDM00426,RH-41,Soft Tissue,Rhabdomyosarcoma
+297,SIDM00427,RH-1,Bone,Ewing's Sarcoma
+298,SIDM00428,NB4,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+299,SIDM00429,NALM-6,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+300,SIDM00431,MOLT-16,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+301,SIDM00434,MOLP-8,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+302,SIDM00435,MOLM-16,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+303,SIDM00437,MOLM-13,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+304,SIDM00438,MN-60,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+305,SIDM00441,ML-2,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+306,SIDM00442,ML-1,Thyroid,Thyroid Gland Carcinoma
+307,SIDM00443,NU-DUL-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+308,SIDM00444,OACM5-1,Esophagus,Esophageal Carcinoma
+309,SIDM00445,OACp4C,Esophagus,Esophageal Carcinoma
+310,SIDM00446,OCI-AML2,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+311,SIDM00447,REH,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+312,SIDM00448,RC-K8,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+313,SIDM00449,RCH-ACV,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+314,SIDM00450,PL-21,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+315,SIDM00451,PF-382,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+316,SIDM00453,PA-TU-8988T,Pancreas,Pancreatic Carcinoma
+317,SIDM00454,RH-18,Soft Tissue,Rhabdomyosarcoma
+318,SIDM00455,PA-TU-8902,Pancreas,Pancreatic Carcinoma
+319,SIDM00457,OPM-2,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+320,SIDM00458,OCI-M1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+321,SIDM00459,OCI-LY7,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+322,SIDM00460,OCI-LY-19,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+323,SIDM00461,OCI-AML5,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+324,SIDM00462,OCI-AML3,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+325,SIDM00463,P12-ICHIKAWA,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+326,SIDM00465,OVMIU,Ovary,Ovarian Carcinoma
+327,SIDM00466,OVKATE,Ovary,Ovarian Carcinoma
+328,SIDM00467,QIMR-WIL,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+329,SIDM00469,PSN1,Pancreas,Pancreatic Carcinoma
+330,SIDM00472,PEO1,Ovary,Ovarian Carcinoma
+331,SIDM00474,OV-7,Ovary,Ovarian Carcinoma
+332,SIDM00475,OV-56,Ovary,Ovarian Carcinoma
+333,SIDM00476,OV-17R,Ovary,Ovarian Carcinoma
+334,SIDM00477,OE33,Esophagus,Esophageal Carcinoma
+335,SIDM00478,OE21,Esophagus,Esophageal Squamous Cell Carcinoma
+336,SIDM00479,OE19,Esophagus,Esophageal Carcinoma
+337,SIDM00480,OAW-42,Ovary,Ovarian Carcinoma
+338,SIDM00481,OAW-28,Ovary,Ovarian Carcinoma
+339,SIDM00482,RPMI-8866,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+340,SIDM00483,SK-GT-4,Esophagus,Esophageal Carcinoma
+341,SIDM00484,TT,Thyroid,Thyroid Gland Carcinoma
+342,SIDM00485,BICR22,Head and Neck,Oral Cavity Carcinoma
+343,SIDM00486,EBC-1,Lung,Squamous Cell Lung Carcinoma
+344,SIDM00487,CCK-81,Large Intestine,Colorectal Carcinoma
+345,SIDM00488,CaR-1,Large Intestine,Colorectal Carcinoma
+346,SIDM00489,Ca9-22,Head and Neck,Oral Cavity Carcinoma
+347,SIDM00490,Becker,Central Nervous System,Glioma
+348,SIDM00491,ASH-3,Thyroid,Thyroid Gland Carcinoma
+349,SIDM00492,AM-38,Central Nervous System,Glioblastoma
+350,SIDM00493,NCI-H292,Lung,Other Solid Cancers
+351,SIDM00494,ABC-1,Lung,Non-Small Cell Lung Carcinoma
+352,SIDM00495,A3-KAW,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+353,SIDM00496,HTC-C3,Thyroid,Thyroid Gland Carcinoma
+354,SIDM00498,SNU-C5,Large Intestine,Colorectal Carcinoma
+355,SIDM00499,22RV1,Prostate,Prostate Carcinoma
+356,SIDM00501,BICR78,Head and Neck,Oral Cavity Carcinoma
+357,SIDM00502,A4-Fuk,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+358,SIDM00503,FU97,Stomach,Gastric Carcinoma
+359,SIDM00504,MOG-G-UVW,Central Nervous System,Glioma
+360,SIDM00505,MIA-PaCa-2,Pancreas,Pancreatic Carcinoma
+361,SIDM00506,COR-L88,Lung,Small Cell Lung Carcinoma
+362,SIDM00507,COR-L321,Lung,Other Solid Cancers
+363,SIDM00508,COR-L32,Lung,Squamous Cell Lung Carcinoma
+364,SIDM00509,COR-L311,Lung,Small Cell Lung Carcinoma
+365,SIDM00510,COR-L303,Lung,Small Cell Lung Carcinoma
+366,SIDM00511,COR-L279,Lung,Small Cell Lung Carcinoma
+367,SIDM00512,COR-L23,Lung,Non-Small Cell Lung Carcinoma
+368,SIDM00513,COR-L105,Lung,Non-Small Cell Lung Carcinoma
+369,SIDM00515,COLO-800,Skin,Melanoma
+370,SIDM00516,MZ7-mel,Skin,Melanoma
+371,SIDM00521,COR-L95,Lung,Small Cell Lung Carcinoma
+372,SIDM00522,DMS-273,Lung,Small Cell Lung Carcinoma
+373,SIDM00523,DMS-53,Lung,Small Cell Lung Carcinoma
+374,SIDM00524,DMS-79,Lung,Small Cell Lung Carcinoma
+375,SIDM00525,MG-63,Bone,Osteosarcoma
+376,SIDM00526,MEG-01,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+377,SIDM00527,MDST8,Large Intestine,Colorectal Carcinoma
+378,SIDM00528,MDA-MB-361,Breast,Breast Carcinoma
+379,SIDM00529,MDA-MB-157,Breast,Breast Carcinoma
+380,SIDM00530,KYAE-1,Esophagus,Esophageal Carcinoma
+381,SIDM00531,HuP-T4,Pancreas,Pancreatic Carcinoma
+382,SIDM00532,MOG-G-CCM,Central Nervous System,Glioma
+383,SIDM00533,HuP-T3,Pancreas,Pancreatic Carcinoma
+384,SIDM00534,HT-115,Large Intestine,Colorectal Carcinoma
+385,SIDM00535,H-EMC-SS,Bone,Chondrosarcoma
+386,SIDM00537,GP5d,Large Intestine,Colorectal Carcinoma
+387,SIDM00538,ESO51,Esophagus,Esophageal Carcinoma
+388,SIDM00539,ESO26,Esophagus,Esophageal Carcinoma
+389,SIDM00540,DOK,Head and Neck,Oral Cavity Carcinoma
+390,SIDM00541,HT55,Large Intestine,Colorectal Carcinoma
+391,SIDM00542,D-392MG,Central Nervous System,Glioblastoma
+392,SIDM00543,GAK,Skin,Melanoma
+393,SIDM00544,GOTO,Peripheral Nervous System,Neuroblastoma
+394,SIDM00545,Mewo,Skin,Melanoma
+395,SIDM00547,LU-65,Lung,Non-Small Cell Lung Carcinoma
+396,SIDM00548,LK-2,Lung,Squamous Cell Lung Carcinoma
+397,SIDM00549,LC4-1,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+398,SIDM00550,KYSE-50,Esophagus,Esophageal Squamous Cell Carcinoma
+399,SIDM00551,KYSE-220,Esophagus,Esophageal Squamous Cell Carcinoma
+400,SIDM00552,KYM-1,Soft Tissue,Rhabdomyosarcoma
+401,SIDM00553,KY821,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+402,SIDM00554,KURAMOCHI,Ovary,Ovarian Carcinoma
+403,SIDM00555,KS-1,Central Nervous System,Glioblastoma
+404,SIDM00556,KP-N-YN,Peripheral Nervous System,Neuroblastoma
+405,SIDM00557,KP-N-RT-BM-1,Peripheral Nervous System,Neuroblastoma
+406,SIDM00560,MKN7,Stomach,Gastric Carcinoma
+407,SIDM00561,MLMA,Haematopoietic and Lymphoid,Other Blood Cancers
+408,SIDM00562,MRK-nu-1,Breast,Breast Carcinoma
+409,SIDM00564,OVISE,Ovary,Ovarian Carcinoma
+410,SIDM00565,OSC-20,Head and Neck,Oral Cavity Carcinoma
+411,SIDM00566,OSC-19,Head and Neck,Oral Cavity Carcinoma
+412,SIDM00567,ONS-76,Central Nervous System,Other Solid Cancers
+413,SIDM00568,OCUM-1,Stomach,Gastric Carcinoma
+414,SIDM00569,NY,Bone,Osteosarcoma
+415,SIDM00570,NUGC-4,Stomach,Gastric Carcinoma
+416,SIDM00571,KP-3,Pancreas,Pancreatic Carcinoma
+417,SIDM00572,NUGC-3,Stomach,Gastric Carcinoma
+418,SIDM00573,no-11,Central Nervous System,Glioblastoma
+419,SIDM00574,no-10,Central Nervous System,Glioblastoma
+420,SIDM00575,NMC-G1,Central Nervous System,Glioma
+421,SIDM00576,NKM-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+422,SIDM00577,NH-12,Peripheral Nervous System,Neuroblastoma
+423,SIDM00578,NB1,Peripheral Nervous System,Neuroblastoma
+424,SIDM00579,NB(TU)1-10,Peripheral Nervous System,Neuroblastoma
+425,SIDM00580,NOMO-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+426,SIDM00581,GB-1,Central Nervous System,Glioblastoma
+427,SIDM00582,KP-2,Pancreas,Pancreatic Carcinoma
+428,SIDM00583,KP-1N,Pancreas,Pancreatic Carcinoma
+429,SIDM00584,HuO-3N1,Bone,Osteosarcoma
+430,SIDM00585,HuH-7,Liver,Hepatocellular Carcinoma
+431,SIDM00586,huH-1,Liver,Hepatocellular Carcinoma
+432,SIDM00587,HuCCT1,Biliary Tract,Biliary Tract Carcinoma
+433,SIDM00588,HSC-4,Head and Neck,Oral Cavity Carcinoma
+434,SIDM00589,HSC-3,Head and Neck,Oral Cavity Carcinoma
+435,SIDM00590,HSC-2,Head and Neck,Oral Cavity Carcinoma
+436,SIDM00591,HO-1-u-1,Head and Neck,Oral Cavity Carcinoma
+437,SIDM00592,HO-1-N-1,Head and Neck,Oral Cavity Carcinoma
+438,SIDM00594,HEL,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+439,SIDM00596,HEC-1,Endometrium,Endometrial Carcinoma
+440,SIDM00598,HARA,Lung,Squamous Cell Lung Carcinoma
+441,SIDM00599,HuO9,Bone,Osteosarcoma
+442,SIDM00600,IHH-4,Thyroid,Thyroid Gland Carcinoma
+443,SIDM00602,IM-95,Stomach,Gastric Carcinoma
+444,SIDM00603,KOSC-2,Head and Neck,Head and Neck Carcinoma
+445,SIDM00604,KON,Head and Neck,Oral Cavity Carcinoma
+446,SIDM00606,KNS-62,Lung,Squamous Cell Lung Carcinoma
+447,SIDM00607,KNS-42,Central Nervous System,Glioblastoma
+448,SIDM00608,KMS-11,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+449,SIDM00609,KMRC-20,Kidney,Kidney Carcinoma
+450,SIDM00611,KMRC-1,Kidney,Kidney Carcinoma
+451,SIDM00612,KINGS-1,Central Nervous System,Glioma
+452,SIDM00613,KALS-1,Central Nervous System,Glioblastoma
+453,SIDM00614,JHH-7,Liver,Hepatocellular Carcinoma
+454,SIDM00615,JHH-6,Liver,Hepatocellular Carcinoma
+455,SIDM00616,JHH-4,Liver,Hepatocellular Carcinoma
+456,SIDM00617,JHH-2,Liver,Hepatocellular Carcinoma
+457,SIDM00618,JHH-1,Liver,Hepatocellular Carcinoma
+458,SIDM00619,KMH-2,Thyroid,Thyroid Gland Carcinoma
+459,SIDM00620,D-336MG,Central Nervous System,Glioblastoma
+460,SIDM00621,EW-13,Bone,Ewing's Sarcoma
+461,SIDM00622,D-247MG,Central Nervous System,Glioblastoma
+462,SIDM00623,Mo-T,Haematopoietic and Lymphoid,Other Blood Cancers
+463,SIDM00625,MES-SA,Uterus,Other Sarcomas
+464,SIDM00627,ME-180,Cervix,Cervical Carcinoma
+465,SIDM00628,MDA-MB-468,Breast,Breast Carcinoma
+466,SIDM00629,MDA-MB-436,Breast,Breast Carcinoma
+467,SIDM00630,MDA-MB-415,Breast,Breast Carcinoma
+468,SIDM00631,MDA-MB-330,Breast,Breast Carcinoma
+469,SIDM00632,IM-9,Haematopoietic and Lymphoid,Non-Cancerous
+470,SIDM00633,MDA-MB-175-VII,Breast,Breast Carcinoma
+471,SIDM00637,MC116,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+472,SIDM00638,MS751,Cervix,Cervical Carcinoma
+473,SIDM00640,MSTO-211H,Lung,Mesothelioma
+474,SIDM00641,NAMALWA,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+475,SIDM00645,NCI-H1355,Lung,Non-Small Cell Lung Carcinoma
+476,SIDM00646,NCI-H1341,Lung,Small Cell Lung Carcinoma
+477,SIDM00648,NCI-H1304,Lung,Small Cell Lung Carcinoma
+478,SIDM00649,NCI-H1299,Lung,Non-Small Cell Lung Carcinoma
+479,SIDM00650,NCI-H128,Lung,Small Cell Lung Carcinoma
+480,SIDM00651,NCI-H1155,Lung,Non-Small Cell Lung Carcinoma
+481,SIDM00652,NCI-H1105,Lung,Small Cell Lung Carcinoma
+482,SIDM00653,NCI-H1092,Lung,Small Cell Lung Carcinoma
+483,SIDM00654,NCI-H1048,Lung,Small Cell Lung Carcinoma
+484,SIDM00655,NCCIT,Testis,Other Solid Cancers
+485,SIDM00657,MV-4-11,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+486,SIDM00658,NCI-H1435,Lung,Non-Small Cell Lung Carcinoma
+487,SIDM00659,M059J,Central Nervous System,Glioblastoma
+488,SIDM00660,LS-411N,Large Intestine,Colorectal Carcinoma
+489,SIDM00661,HT,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+490,SIDM00662,Hs-940-T,Skin,Melanoma
+491,SIDM00663,Hs-939-T,Skin,Melanoma
+492,SIDM00664,Hs-766T,Pancreas,Pancreatic Carcinoma
+493,SIDM00665,Hs-746T,Stomach,Gastric Carcinoma
+494,SIDM00666,Hs-683,Central Nervous System,Glioma
+495,SIDM00667,Hs-633T,Soft Tissue,Other Sarcomas
+496,SIDM00668,Hs-445,Haematopoietic and Lymphoid,Non-Cancerous
+497,SIDM00669,HPAF-II,Pancreas,Pancreatic Carcinoma
+498,SIDM00670,HPAC,Pancreas,Pancreatic Carcinoma
+499,SIDM00671,HH,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+500,SIDM00672,Hep3B2-1-7,Liver,Hepatocellular Carcinoma
+501,SIDM00673,HCC70,Breast,Breast Carcinoma
+502,SIDM00675,HCC38,Breast,Breast Carcinoma
+503,SIDM00676,HT-1197,Bladder,Bladder Carcinoma
+504,SIDM00677,LS-513,Large Intestine,Colorectal Carcinoma
+505,SIDM00678,HT-1376,Bladder,Bladder Carcinoma
+506,SIDM00679,HT-3,Cervix,Cervical Carcinoma
+507,SIDM00680,LS-180,Large Intestine,Colorectal Carcinoma
+508,SIDM00681,LS1034,Large Intestine,Colorectal Carcinoma
+509,SIDM00683,LNCaP-Clone-FGC,Prostate,Prostate Carcinoma
+510,SIDM00684,LN-229,Central Nervous System,Glioblastoma
+511,SIDM00685,LN-18,Central Nervous System,Glioblastoma
+512,SIDM00686,KLE,Endometrium,Endometrial Carcinoma
+513,SIDM00687,KATOIII,Stomach,Gastric Carcinoma
+514,SIDM00688,JSC-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+515,SIDM00689,JM1,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+516,SIDM00690,JHU-029,Head and Neck,Head and Neck Carcinoma
+517,SIDM00693,J82,Bladder,Bladder Carcinoma
+518,SIDM00694,HuTu-80,Small Intestine,Other Solid Cancers
+519,SIDM00695,HT-144,Skin,Melanoma
+520,SIDM00697,NCI-H1436,Lung,Small Cell Lung Carcinoma
+521,SIDM00698,NCI-H146,Lung,Small Cell Lung Carcinoma
+522,SIDM00699,NCI-H2141,Lung,Small Cell Lung Carcinoma
+523,SIDM00700,NCI-H2135,Lung,Non-Small Cell Lung Carcinoma
+524,SIDM00702,NCI-H2122,Lung,Non-Small Cell Lung Carcinoma
+525,SIDM00703,NCI-H2110,Lung,Non-Small Cell Lung Carcinoma
+526,SIDM00704,NCI-H211,Lung,Small Cell Lung Carcinoma
+527,SIDM00706,NCI-H209,Lung,Small Cell Lung Carcinoma
+528,SIDM00708,NCI-H2087,Lung,Non-Small Cell Lung Carcinoma
+529,SIDM00709,NCI-H2085,Lung,Non-Small Cell Lung Carcinoma
+530,SIDM00710,NCI-H2081,Lung,Small Cell Lung Carcinoma
+531,SIDM00713,NCI-H2052,Lung,Mesothelioma
+532,SIDM00715,NCI-H2030,Lung,Non-Small Cell Lung Carcinoma
+533,SIDM00716,NCI-H2170,Lung,Squamous Cell Lung Carcinoma
+534,SIDM00718,NCI-H358,Lung,Non-Small Cell Lung Carcinoma
+535,SIDM00719,NCI-H345,Lung,Small Cell Lung Carcinoma
+536,SIDM00720,NCI-H28,Lung,Mesothelioma
+537,SIDM00721,NCI-H250,Lung,Small Cell Lung Carcinoma
+538,SIDM00722,NCI-H2452,Lung,Mesothelioma
+539,SIDM00723,NCI-H2444,Lung,Non-Small Cell Lung Carcinoma
+540,SIDM00724,NCI-H2405,Lung,Non-Small Cell Lung Carcinoma
+541,SIDM00726,NCI-H2347,Lung,Non-Small Cell Lung Carcinoma
+542,SIDM00727,NCI-H2342,Lung,Non-Small Cell Lung Carcinoma
+543,SIDM00728,NCI-H2291,Lung,Non-Small Cell Lung Carcinoma
+544,SIDM00729,NCI-H2228,Lung,Non-Small Cell Lung Carcinoma
+545,SIDM00730,NCI-H2227,Lung,Small Cell Lung Carcinoma
+546,SIDM00731,NCI-H2196,Lung,Small Cell Lung Carcinoma
+547,SIDM00732,D-263MG,Central Nervous System,Glioblastoma
+548,SIDM00733,NCI-H2171,Lung,Small Cell Lung Carcinoma
+549,SIDM00734,NCI-H1437,Lung,Non-Small Cell Lung Carcinoma
+550,SIDM00735,NCI-H2029,Lung,Small Cell Lung Carcinoma
+551,SIDM00737,NCI-H1770,Lung,Non-Small Cell Lung Carcinoma
+552,SIDM00738,NCI-H1755,Lung,Non-Small Cell Lung Carcinoma
+553,SIDM00739,NCI-H1734,Lung,Non-Small Cell Lung Carcinoma
+554,SIDM00740,NCI-H1703,Lung,Squamous Cell Lung Carcinoma
+555,SIDM00741,NCI-H1694,Lung,Small Cell Lung Carcinoma
+556,SIDM00742,NCI-H1693,Lung,Non-Small Cell Lung Carcinoma
+557,SIDM00743,NCI-H1666,Lung,Non-Small Cell Lung Carcinoma
+558,SIDM00744,NCI-H1651,Lung,Non-Small Cell Lung Carcinoma
+559,SIDM00745,NCI-H1650,Lung,Non-Small Cell Lung Carcinoma
+560,SIDM00746,NCI-H1648,Lung,Non-Small Cell Lung Carcinoma
+561,SIDM00747,NCI-H1623,Lung,Non-Small Cell Lung Carcinoma
+562,SIDM00748,NCI-H1581,Lung,Non-Small Cell Lung Carcinoma
+563,SIDM00749,NCI-H1573,Lung,Non-Small Cell Lung Carcinoma
+564,SIDM00750,NCI-H1568,Lung,Non-Small Cell Lung Carcinoma
+565,SIDM00751,NCI-H1563,Lung,Non-Small Cell Lung Carcinoma
+566,SIDM00753,NCI-H2023,Lung,Squamous Cell Lung Carcinoma
+567,SIDM00754,NCI-H1781,Lung,Non-Small Cell Lung Carcinoma
+568,SIDM00755,NCI-H1793,Lung,Non-Small Cell Lung Carcinoma
+569,SIDM00756,NCI-H2009,Lung,Non-Small Cell Lung Carcinoma
+570,SIDM00758,NCI-H1993,Lung,Non-Small Cell Lung Carcinoma
+571,SIDM00759,NCI-H1975,Lung,Non-Small Cell Lung Carcinoma
+572,SIDM00760,NCI-H1963,Lung,Small Cell Lung Carcinoma
+573,SIDM00761,NCI-H196,Lung,Small Cell Lung Carcinoma
+574,SIDM00762,NCI-H1944,Lung,Non-Small Cell Lung Carcinoma
+575,SIDM00763,NCI-H1915,Lung,Non-Small Cell Lung Carcinoma
+576,SIDM00767,NCI-H187,Lung,Small Cell Lung Carcinoma
+577,SIDM00768,NCI-H1869,Lung,Non-Small Cell Lung Carcinoma
+578,SIDM00769,NCI-H1838,Lung,Non-Small Cell Lung Carcinoma
+579,SIDM00770,NCI-H1836,Lung,Small Cell Lung Carcinoma
+580,SIDM00771,NCI-H1792,Lung,Non-Small Cell Lung Carcinoma
+581,SIDM00772,HCC2218,Breast,Breast Carcinoma
+582,SIDM00774,HCC2157,Breast,Breast Carcinoma
+583,SIDM00776,LS-123,Large Intestine,Colorectal Carcinoma
+584,SIDM00777,NCI-H508,Large Intestine,Colorectal Carcinoma
+585,SIDM00778,NCI-H747,Large Intestine,Colorectal Carcinoma
+586,SIDM00779,NCI-H716,Large Intestine,Colorectal Carcinoma
+587,SIDM00781,SNU-C2B,Large Intestine,Colorectal Carcinoma
+588,SIDM00782,T84,Large Intestine,Colorectal Carcinoma
+589,SIDM00783,HCT-116,Large Intestine,Colorectal Carcinoma
+590,SIDM00785,KG-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+591,SIDM00789,HCT-15,Large Intestine,Colorectal Carcinoma
+592,SIDM00791,K-562,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+593,SIDM00792,NCI-H1688,Lung,Small Cell Lung Carcinoma
+594,SIDM00793,EB-3,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+595,SIDM00794,A388,Skin,Other Solid Cancers
+596,SIDM00795,A375,Skin,Melanoma
+597,SIDM00796,A253,Head and Neck,Head and Neck Carcinoma
+598,SIDM00797,A2058,Skin,Melanoma
+599,SIDM00798,A204,Soft Tissue,Rhabdomyosarcoma
+600,SIDM00799,A172,Central Nervous System,Glioblastoma
+601,SIDM00801,A101D,Skin,Melanoma
+602,SIDM00803,769-P,Kidney,Kidney Carcinoma
+603,SIDM00806,HOS,Bone,Osteosarcoma
+604,SIDM00807,5637,Bladder,Bladder Carcinoma
+605,SIDM00808,JiyoyeP-2003,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+606,SIDM00810,A427,Lung,Non-Small Cell Lung Carcinoma
+607,SIDM00812,SW1417,Large Intestine,Colorectal Carcinoma
+608,SIDM00813,RPMI-6666,Haematopoietic and Lymphoid,Non-Cancerous
+609,SIDM00814,SW13,Adrenal Gland,Other Solid Cancers
+610,SIDM00815,UWB1.289,Ovary,Ovarian Carcinoma
+611,SIDM00816,RCC-MF,Kidney,Kidney Carcinoma
+612,SIDM00817,RCC-JW,Kidney,Kidney Carcinoma
+613,SIDM00818,RCC-JF,Kidney,Kidney Carcinoma
+614,SIDM00819,RCC-FG2,Kidney,Kidney Carcinoma
+615,SIDM00820,RCC-ER,Kidney,Kidney Carcinoma
+616,SIDM00821,RCC-AB,Kidney,Kidney Carcinoma
+617,SIDM00826,COLO-205,Large Intestine,Colorectal Carcinoma
+618,SIDM00828,HT-1080,Soft Tissue,Other Sarcomas
+619,SIDM00829,HL-60,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+620,SIDM00831,Detroit562,Head and Neck,Head and Neck Carcinoma
+621,SIDM00832,SW948,Large Intestine,Colorectal Carcinoma
+622,SIDM00833,SW837,Large Intestine,Colorectal Carcinoma
+623,SIDM00834,SW1463,Large Intestine,Colorectal Carcinoma
+624,SIDM00835,SW1116,Large Intestine,Colorectal Carcinoma
+625,SIDM00837,SW48,Large Intestine,Colorectal Carcinoma
+626,SIDM00839,LoVo,Large Intestine,Colorectal Carcinoma
+627,SIDM00841,SW620,Large Intestine,Colorectal Carcinoma
+628,SIDM00842,COLO-320-HSR,Large Intestine,Colorectal Carcinoma
+629,SIDM00844,Raji,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+630,SIDM00845,Daudi,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+631,SIDM00846,HeLa,Cervix,Cervical Carcinoma
+632,SIDM00847,RD,Soft Tissue,Rhabdomyosarcoma
+633,SIDM00848,A673,Bone,Ewing's Sarcoma
+634,SIDM00849,A704,Kidney,Kidney Carcinoma
+635,SIDM00850,AGS,Stomach,Gastric Carcinoma
+636,SIDM00852,H4,Central Nervous System,Glioma
+637,SIDM00853,GCT,Soft Tissue,Other Sarcomas
+638,SIDM00854,GA-10,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+639,SIDM00855,G-402,Soft Tissue,Other Sarcomas
+640,SIDM00856,G-401,Kidney,Other Solid Cancers
+641,SIDM00857,G-361,Skin,Melanoma
+642,SIDM00859,Farage,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+643,SIDM00860,FADU,Head and Neck,Head and Neck Carcinoma
+644,SIDM00861,ES-2,Ovary,Ovarian Carcinoma
+645,SIDM00863,EB2,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+646,SIDM00864,DoTc2-4510,Cervix,Cervical Carcinoma
+647,SIDM00865,DMS-114,Lung,Small Cell Lung Carcinoma
+648,SIDM00866,HCC1143,Breast,Breast Carcinoma
+649,SIDM00867,DBTRG-05MG,Central Nervous System,Glioblastoma
+650,SIDM00870,HCC202,Breast,Breast Carcinoma
+651,SIDM00872,HCC1954,Breast,Breast Carcinoma
+652,SIDM00874,HCC1937,Breast,Breast Carcinoma
+653,SIDM00875,HCC1806,Breast,Breast Carcinoma
+654,SIDM00877,HCC1599,Breast,Breast Carcinoma
+655,SIDM00878,HCC1569,Breast,Breast Carcinoma
+656,SIDM00879,HCC1500,Breast,Breast Carcinoma
+657,SIDM00881,HCC1428,Breast,Breast Carcinoma
+658,SIDM00882,HCC1419,Breast,Breast Carcinoma
+659,SIDM00884,HCC1395,Breast,Breast Carcinoma
+660,SIDM00885,HCC1187,Breast,Breast Carcinoma
+661,SIDM00886,DB,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+662,SIDM00887,Daoy,Central Nervous System,Other Solid Cancers
+663,SIDM00888,D-283MED,Central Nervous System,Other Solid Cancers
+664,SIDM00889,C-33-A,Cervix,Cervical Carcinoma
+665,SIDM00890,C32,Skin,Melanoma
+666,SIDM00892,BT-483,Breast,Breast Carcinoma
+667,SIDM00893,BT-20,Breast,Breast Carcinoma
+668,SIDM00895,BC-3,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+669,SIDM00896,BC-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+670,SIDM00898,AU565,Breast,Breast Carcinoma
+671,SIDM00899,AsPC-1,Pancreas,Pancreatic Carcinoma
+672,SIDM00900,ARH-77,Haematopoietic and Lymphoid,Non-Cancerous
+673,SIDM00901,AN3-CA,Endometrium,Endometrial Carcinoma
+674,SIDM00903,A549,Lung,Non-Small Cell Lung Carcinoma
+675,SIDM00905,C-4-I,Cervix,Cervical Carcinoma
+676,SIDM00907,CA46,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+677,SIDM00909,COLO-829,Skin,Melanoma
+678,SIDM00910,CHP-212,Peripheral Nervous System,Neuroblastoma
+679,SIDM00917,CESS,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+680,SIDM00918,Caov-4,Ovary,Ovarian Carcinoma
+681,SIDM00919,Caov-3,Ovary,Ovarian Carcinoma
+682,SIDM00920,CAMA-1,Breast,Breast Carcinoma
+683,SIDM00921,Calu-6,Lung,Non-Small Cell Lung Carcinoma
+684,SIDM00922,Calu-3,Lung,Non-Small Cell Lung Carcinoma
+685,SIDM00923,Ca-Ski,Cervix,Cervical Carcinoma
+686,SIDM00924,ChaGo-K-1,Lung,Other Solid Cancers
+687,SIDM00925,NCI-H441,Lung,Non-Small Cell Lung Carcinoma
+688,SIDM00926,NCI-H2172,Lung,Non-Small Cell Lung Carcinoma
+689,SIDM00927,NCI-H510A,Lung,Small Cell Lung Carcinoma
+690,SIDM00928,CAL-85-1,Breast,Breast Carcinoma
+691,SIDM00929,CAL-78,Bone,Chondrosarcoma
+692,SIDM00930,CAL-72,Bone,Osteosarcoma
+693,SIDM00931,CAL-62,Thyroid,Thyroid Gland Carcinoma
+694,SIDM00932,CAL-54,Kidney,Kidney Carcinoma
+695,SIDM00933,CAL-51,Breast,Breast Carcinoma
+696,SIDM00934,CAPAN-1,Pancreas,Pancreatic Carcinoma
+697,SIDM00935,CAL-39,Vulva,Other Solid Cancers
+698,SIDM00936,CAL-29,Bladder,Bladder Carcinoma
+699,SIDM00937,CAL-27,Head and Neck,Oral Cavity Carcinoma
+700,SIDM00938,CAL-148,Breast,Breast Carcinoma
+701,SIDM00939,CAL-12T,Lung,Non-Small Cell Lung Carcinoma
+702,SIDM00940,CAL-120,Breast,Breast Carcinoma
+703,SIDM00941,CAKI-1,Kidney,Kidney Carcinoma
+704,SIDM00942,CAL-33,Head and Neck,Oral Cavity Carcinoma
+705,SIDM00943,CAPAN-2,Pancreas,Pancreatic Carcinoma
+706,SIDM00944,CL-11,Large Intestine,Colorectal Carcinoma
+707,SIDM00946,DND-41,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+708,SIDM00947,DK-MG,Central Nervous System,Glioblastoma
+709,SIDM00948,DG-75,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+710,SIDM00949,DEL,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+711,SIDM00950,DAN-G,Pancreas,Pancreatic Carcinoma
+712,SIDM00951,CTV-1,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+713,SIDM00952,CRO-AP2,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+714,SIDM00953,CPC-N,Lung,Small Cell Lung Carcinoma
+715,SIDM00954,COLO-824,Breast,Breast Carcinoma
+716,SIDM00955,COLO-783,Skin,Melanoma
+717,SIDM00956,COLO-680N,Esophagus,Esophageal Squamous Cell Carcinoma
+718,SIDM00957,COLO-678,Large Intestine,Colorectal Carcinoma
+719,SIDM00958,CML-T1,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+720,SIDM00959,CMK,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+721,SIDM00961,CADO-ES1,Bone,Ewing's Sarcoma
+722,SIDM00962,BV-173,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+723,SIDM00963,BT-474,Breast,Breast Carcinoma
+724,SIDM00964,BPH-1,Prostate,Non-Cancerous
+725,SIDM00965,NCI-H446,Lung,Small Cell Lung Carcinoma
+726,SIDM00966,OVCA433,Ovary,Ovarian Carcinoma
+727,SIDM00967,OVCA420,Ovary,Ovarian Carcinoma
+728,SIDM00968,Hey,Ovary,Ovarian Carcinoma
+729,SIDM00969,DOV13,Ovary,Ovarian Carcinoma
+730,SIDM00970,DSH1,Bladder,Bladder Carcinoma
+731,SIDM00971,ZR-75-30,Breast,Breast Carcinoma
+732,SIDM00973,WM793B,Skin,Melanoma
+733,SIDM00974,WM35,Skin,Melanoma
+734,SIDM00975,WM278,Skin,Melanoma
+735,SIDM00976,WM1552C,Skin,Melanoma
+736,SIDM00980,23132-87,Stomach,Gastric Carcinoma
+737,SIDM00981,DOHH-2,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+738,SIDM00983,647-V,Bladder,Bladder Carcinoma
+739,SIDM00984,BONNA-12,Haematopoietic and Lymphoid,Other Blood Cancers
+740,SIDM00985,BL-41,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+741,SIDM00986,BHY,Head and Neck,Head and Neck Carcinoma
+742,SIDM00987,BHT-101,Thyroid,Thyroid Gland Carcinoma
+743,SIDM00988,BFTC-909,Kidney,Kidney Carcinoma
+744,SIDM00989,BFTC-905,Bladder,Bladder Carcinoma
+745,SIDM00990,BEN,Lung,Non-Small Cell Lung Carcinoma
+746,SIDM00992,B-CPAP,Thyroid,Thyroid Gland Carcinoma
+747,SIDM00993,AMO-1,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+748,SIDM00994,ALL-SIL,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+749,SIDM00995,A431,Skin,Other Solid Cancers
+750,SIDM00996,8505C,Thyroid,Thyroid Gland Carcinoma
+751,SIDM00997,8305C,Thyroid,Thyroid Gland Carcinoma
+752,SIDM00998,8-MG-BA,Central Nervous System,Glioblastoma
+753,SIDM00999,639-V,Bladder,Bladder Carcinoma
+754,SIDM01000,WM-115,Skin,Melanoma
+755,SIDM01001,DU-4475,Breast,Breast Carcinoma
+756,SIDM01002,EFM-192A,Breast,Breast Carcinoma
+757,SIDM01003,KE-37,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+758,SIDM01004,KCL-22,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+759,SIDM01005,KASUMI-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+760,SIDM01006,KARPAS-620,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+761,SIDM01007,KARPAS-45,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+762,SIDM01008,KARPAS-422,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+763,SIDM01009,KELLY,Peripheral Nervous System,Neuroblastoma
+764,SIDM01010,KARPAS-299,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+765,SIDM01011,KARPAS-1106P,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+766,SIDM01012,JVM-3,Haematopoietic and Lymphoid,Other Blood Cancers
+767,SIDM01013,JVM-2,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+768,SIDM01015,JURL-MK1,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+769,SIDM01016,Jurkat,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+770,SIDM01017,KARPAS-231,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+771,SIDM01018,KM-H2,Haematopoietic and Lymphoid,Hodgkin's Lymphoma
+772,SIDM01019,KMOE-2,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+773,SIDM01020,KMS-12-BM,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+774,SIDM01023,MONO-MAC-6,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+775,SIDM01024,KYSE-70,Esophagus,Esophageal Squamous Cell Carcinoma
+776,SIDM01025,KYSE-520,Esophagus,Esophageal Squamous Cell Carcinoma
+777,SIDM01026,KYSE-510,Esophagus,Esophageal Squamous Cell Carcinoma
+778,SIDM01027,KYSE-450,Esophagus,Esophageal Squamous Cell Carcinoma
+779,SIDM01028,KYSE-410,Esophagus,Esophageal Squamous Cell Carcinoma
+780,SIDM01029,KYSE-270,Esophagus,Esophageal Squamous Cell Carcinoma
+781,SIDM01030,KYSE-180,Esophagus,Esophageal Squamous Cell Carcinoma
+782,SIDM01031,KYSE-150,Esophagus,Esophageal Squamous Cell Carcinoma
+783,SIDM01032,KYSE-140,Esophagus,Esophageal Squamous Cell Carcinoma
+784,SIDM01033,KU-19-19,Bladder,Bladder Carcinoma
+785,SIDM01034,KOPN-8,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+786,SIDM01036,JJN-3,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+787,SIDM01037,JIMT-1,Breast,Breast Carcinoma
+788,SIDM01038,JEKO-1,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+789,SIDM01039,JAR,Placenta,Other Solid Cancers
+790,SIDM01040,FU-OV-1,Ovary,Ovarian Carcinoma
+791,SIDM01041,FLO-1,Esophagus,Esophageal Carcinoma
+792,SIDM01042,EVSA-T,Breast,Breast Carcinoma
+793,SIDM01043,ESS-1,Endometrium,Other Sarcomas
+794,SIDM01044,EPLC-272H,Lung,Other Solid Cancers
+795,SIDM01045,EN,Endometrium,Endometrial Carcinoma
+796,SIDM01047,EM-2,Haematopoietic and Lymphoid,Chronic Myelogenous Leukemia
+797,SIDM01048,EJM,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+798,SIDM01049,EHEB,Haematopoietic and Lymphoid,Non-Cancerous
+799,SIDM01051,EFO-27,Ovary,Ovarian Carcinoma
+800,SIDM01052,EFO-21,Ovary,Ovarian Carcinoma
+801,SIDM01055,GAMG,Central Nervous System,Glioblastoma
+802,SIDM01056,EFM-19,Breast,Breast Carcinoma
+803,SIDM01057,GDM-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+804,SIDM01058,GRANTA-519,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+805,SIDM01059,IPC-298,Skin,Melanoma
+806,SIDM01060,IGR-1,Skin,Melanoma
+807,SIDM01062,HDQ-P1,Breast,Breast Carcinoma
+808,SIDM01064,HDLM-2,Haematopoietic and Lymphoid,Hodgkin's Lymphoma
+809,SIDM01066,IGR-37,Skin,Melanoma
+810,SIDM01067,HCC-827,Lung,Non-Small Cell Lung Carcinoma
+811,SIDM01068,HCC-78,Lung,Non-Small Cell Lung Carcinoma
+812,SIDM01069,HCC-44,Lung,Non-Small Cell Lung Carcinoma
+813,SIDM01070,HCC-366,Lung,Non-Small Cell Lung Carcinoma
+814,SIDM01071,HCC-33,Lung,Small Cell Lung Carcinoma
+815,SIDM01072,HCC-15,Lung,Squamous Cell Lung Carcinoma
+816,SIDM01073,HC-1,Haematopoietic and Lymphoid,Other Blood Cancers
+817,SIDM01076,697,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+818,SIDM01077,VCaP,Prostate,Prostate Carcinoma
+819,SIDM01078,SHP-77,Lung,Small Cell Lung Carcinoma
+820,SIDM01079,SH-4,Skin,Melanoma
+821,SIDM01080,SCC-9,Head and Neck,Oral Cavity Carcinoma
+822,SIDM01081,SCC-4,Head and Neck,Oral Cavity Carcinoma
+823,SIDM01082,SCC-25,Head and Neck,Oral Cavity Carcinoma
+824,SIDM01083,SCC-15,Head and Neck,Oral Cavity Carcinoma
+825,SIDM01084,Saos-2,Bone,Osteosarcoma
+826,SIDM01085,RT4,Bladder,Bladder Carcinoma
+827,SIDM01086,RS4-11,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+828,SIDM01087,RPMI-7951,Skin,Melanoma
+829,SIDM01088,RL95-2,Endometrium,Endometrial Carcinoma
+830,SIDM01089,RL,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+831,SIDM01090,RKO,Large Intestine,Colorectal Carcinoma
+832,SIDM01092,RF-48,Haematopoietic and Lymphoid,B-Cell Non-Hodgkin's Lymphoma
+833,SIDM01093,SiHa,Cervix,Cervical Carcinoma
+834,SIDM01095,SJRH30,Soft Tissue,Rhabdomyosarcoma
+835,SIDM01096,SK-CO-1,Large Intestine,Colorectal Carcinoma
+836,SIDM01097,SK-PN-DW,Central Nervous System,Other Solid Cancers
+837,SIDM01098,SK-N-SH,Peripheral Nervous System,Neuroblastoma
+838,SIDM01099,SK-N-FI,Peripheral Nervous System,Neuroblastoma
+839,SIDM01100,SK-N-DZ,Peripheral Nervous System,Neuroblastoma
+840,SIDM01101,SK-N-AS,Peripheral Nervous System,Neuroblastoma
+841,SIDM01102,WIL2-NS,Haematopoietic and Lymphoid,Non-Cancerous
+842,SIDM01103,SK-MES-1,Lung,Squamous Cell Lung Carcinoma
+843,SIDM01104,SK-MEL-31,Skin,Melanoma
+844,SIDM01105,SK-MEL-3,Skin,Melanoma
+845,SIDM01106,SK-MEL-24,Skin,Melanoma
+846,SIDM01107,SK-MEL-1,Skin,Melanoma
+847,SIDM01109,SK-LMS-1,Soft Tissue,Other Sarcomas
+848,SIDM01110,SK-HEP-1,Liver,Hepatocellular Carcinoma
+849,SIDM01111,SK-ES-1,Bone,Ewing's Sarcoma
+850,SIDM01112,SJSA-1,Bone,Osteosarcoma
+851,SIDM01113,SK-UT-1,Uterus,Other Sarcomas
+852,SIDM01114,PWR-1E,Prostate,Non-Cancerous
+853,SIDM01116,NCI-H810,Lung,Non-Small Cell Lung Carcinoma
+854,SIDM01117,NCI-H748,Lung,Small Cell Lung Carcinoma
+855,SIDM01118,NCI-H740,Lung,Small Cell Lung Carcinoma
+856,SIDM01119,NCI-H727,Lung,Other Solid Cancers
+857,SIDM01120,NCI-H720,Lung,Other Solid Cancers
+858,SIDM01121,NCI-H69,Lung,Small Cell Lung Carcinoma
+859,SIDM01122,NCI-H661,Lung,Non-Small Cell Lung Carcinoma
+860,SIDM01123,NCI-H660,Prostate,Prostate Carcinoma
+861,SIDM01124,NCI-H650,Lung,Non-Small Cell Lung Carcinoma
+862,SIDM01125,NCI-H647,Lung,Non-Small Cell Lung Carcinoma
+863,SIDM01126,NCI-H64,Lung,Small Cell Lung Carcinoma
+864,SIDM01127,NCI-H596,Lung,Non-Small Cell Lung Carcinoma
+865,SIDM01128,NCI-H526,Lung,Small Cell Lung Carcinoma
+866,SIDM01129,NCI-H524,Lung,Small Cell Lung Carcinoma
+867,SIDM01130,NCI-H520,Lung,Squamous Cell Lung Carcinoma
+868,SIDM01131,NCI-H82,Lung,Small Cell Lung Carcinoma
+869,SIDM01132,PFSK-1,Central Nervous System,Other Solid Cancers
+870,SIDM01133,NCI-H835,Lung,Other Solid Cancers
+871,SIDM01134,NCI-H841,Lung,Small Cell Lung Carcinoma
+872,SIDM01135,PANC-10-05,Pancreas,Pancreatic Carcinoma
+873,SIDM01136,PANC-08-13,Pancreas,Pancreatic Carcinoma
+874,SIDM01137,PANC-04-03,Pancreas,Pancreatic Carcinoma
+875,SIDM01138,PANC-03-27,Pancreas,Pancreatic Carcinoma
+876,SIDM01139,PANC-02-03,Pancreas,Pancreatic Carcinoma
+877,SIDM01140,PA-1,Ovary,Ovarian Carcinoma
+878,SIDM01141,OV-90,Ovary,Ovarian Carcinoma
+879,SIDM01144,SNU-5,Stomach,Gastric Carcinoma
+880,SIDM01145,SNU-16,Stomach,Gastric Carcinoma
+881,SIDM01146,SNU-1,Stomach,Gastric Carcinoma
+882,SIDM01147,NCI-N87,Stomach,Gastric Carcinoma
+883,SIDM01148,NCI-H929,Haematopoietic and Lymphoid,Plasma Cell Myeloma
+884,SIDM01149,NCI-H847,Lung,Small Cell Lung Carcinoma
+885,SIDM01150,NCI-H838,Lung,Non-Small Cell Lung Carcinoma
+886,SIDM01154,SUP-T1,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+887,SIDM01155,SW1088,Central Nervous System,Glioma
+888,SIDM01156,SW1271,Lung,Small Cell Lung Carcinoma
+889,SIDM01157,SW954,Vulva,Other Solid Cancers
+890,SIDM01159,SW872,Soft Tissue,Other Sarcomas
+891,SIDM01160,SW780,Bladder,Bladder Carcinoma
+892,SIDM01161,SW982,Soft Tissue,Other Sarcomas
+893,SIDM01162,SW156,Kidney,Kidney Carcinoma
+894,SIDM01163,SW1573,Lung,Non-Small Cell Lung Carcinoma
+895,SIDM01164,SW1783,Central Nervous System,Glioma
+896,SIDM01165,SW1990,Pancreas,Pancreatic Carcinoma
+897,SIDM01168,SW626,Large Intestine,Colorectal Carcinoma
+898,SIDM01169,TOV-21G,Ovary,Ovarian Carcinoma
+899,SIDM01170,TOV-112D,Ovary,Ovarian Carcinoma
+900,SIDM01171,T98G,Central Nervous System,Glioblastoma
+901,SIDM01172,THP-1,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+902,SIDM01173,TE-441-T,Soft Tissue,Rhabdomyosarcoma
+903,SIDM01174,SW756,Cervix,Cervical Carcinoma
+904,SIDM01175,SW684,Soft Tissue,Other Sarcomas
+905,SIDM01176,SUP-B15,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+906,SIDM01177,SUP-B8,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+907,SIDM01178,SW962,Vulva,Other Solid Cancers
+908,SIDM01179,VA-ES-BJ,Soft Tissue,Other Sarcomas
+909,SIDM01180,SNU-387,Liver,Hepatocellular Carcinoma
+910,SIDM01181,SNU-398,Liver,Hepatocellular Carcinoma
+911,SIDM01182,UM-UC-3,Bladder,Bladder Carcinoma
+912,SIDM01183,UMC-11,Lung,Other Solid Cancers
+913,SIDM01184,T24,Bladder,Bladder Carcinoma
+914,SIDM01185,U-CH2,Bone,Other Solid Cancers
+915,SIDM01186,UACC-893,Breast,Breast Carcinoma
+916,SIDM01187,UACC-812,Breast,Breast Carcinoma
+917,SIDM01188,SU8686,Pancreas,Pancreatic Carcinoma
+918,SIDM01189,U-87-MG,Central Nervous System,Glioblastoma
+919,SIDM01190,TCCSUP,Bladder,Bladder Carcinoma
+920,SIDM01191,U-2-OS,Bone,Osteosarcoma
+921,SIDM01193,U-118-MG,Central Nervous System,Glioma
+922,SIDM01194,SNU-449,Liver,Hepatocellular Carcinoma
+923,SIDM01196,SNU-475,Liver,Hepatocellular Carcinoma
+924,SIDM01197,SNU-C1,Large Intestine,Colorectal Carcinoma
+925,SIDM01198,ST486,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+926,SIDM01199,SNU-423,Liver,Hepatocellular Carcinoma
+927,SIDM01205,TUR,Haematopoietic and Lymphoid,Acute Myeloid Leukemia
+928,SIDM01206,IMR-5,Peripheral Nervous System,Neuroblastoma
+929,SIDM01210,KNS-81-FD,Central Nervous System,Glioblastoma
+930,SIDM01217,MY-M12,Haematopoietic and Lymphoid,Other Blood Cancers
+931,SIDM01218,JEG-3,Placenta,Other Solid Cancers
+932,SIDM01220,LNZTA3WT4,Central Nervous System,Glioma
+933,SIDM01228,CHL-1,Skin,Melanoma
+934,SIDM01229,BE2-M17,Peripheral Nervous System,Neuroblastoma
+935,SIDM01233,C2BBe1,Large Intestine,Colorectal Carcinoma
+936,SIDM01237,C3A,Liver,Hepatocellular Carcinoma
+937,SIDM01240,451Lu,Skin,Melanoma
+938,SIDM01242,MMAc-SF,Skin,Melanoma
+939,SIDM01245,BE-13,Haematopoietic and Lymphoid,T-Lymphoblastic Leukemia
+940,SIDM01246,MC-IXC,Bone,Ewing's Sarcoma
+941,SIDM01247,Ramos-2G6-4C10,Haematopoietic and Lymphoid,Burkitt's Lymphoma
+942,SIDM01248,CGTH-W-1,Thyroid,Thyroid Gland Carcinoma
+943,SIDM01251,H9,Haematopoietic and Lymphoid,T-Cell Non-Hodgkin's Lymphoma
+944,SIDM01259,GR-ST,Haematopoietic and Lymphoid,B-Lymphoblastic Leukemia
+945,SIDM01265,MM1S,Haematopoietic and Lymphoid,Plasma Cell Myeloma
