@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+
+# Large raw archives & dense omics matrices (>50 MB; regenerated via scripts/00 & 01)
+data/raw/*.zip
+data/raw/*.xlsx
+data/raw/expression_tpm_*.csv
+data/raw/cnv_total_copy_number_*.csv
+data/raw/mutations_all_*.csv
+data/raw/model_list_*.csv
+data/raw/screened_compounds_*.csv
+data/processed/E_full.npy
+data/processed/C_full.npy
+
+# Model checkpoints & large OOF arrays
+results/checkpoints/
+results/*.pt
+results/oof_*.npy
+figures/
